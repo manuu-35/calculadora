@@ -8,6 +8,10 @@ public class calculadora {
     public static double multiplicar(int a, int b) {
         return (double) a * b;
     }
+    public static double dividir(int a, int b) {
+        return (double) a / b;
+    }
+
 
 
 }
