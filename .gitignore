@@ -1,0 +1,9 @@
+# Archivos compilados
+*.class
+out/
+target/
+# Configuración de IntelliJ IDEA
+.idea/
+*.iml
+# Contraseñas y claves
+.env
