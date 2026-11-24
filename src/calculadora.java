@@ -15,6 +15,9 @@ public class calculadora {
         return (double) a / b;
     }
 
+    public static int restoDivision(int a, int b) {
+        return a * b; // error: debería ser a % b
+    }
 
 
 
