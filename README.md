@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ggergt
 # Calculadora de ejemplo
  titulo-readme
 Prueba 1
